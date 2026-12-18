@@ -1,0 +1,1071 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+
+  <title>Golden Takin Holidays | CRM</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --red: #9E1B32;
+      --orange: #F58220;
+      --bg: #fff7f0;
+      --ink: #2b2220;
+      --line: #eadfd3;
+      --muted: #7a6a62;
+      --white: #fff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Poppins, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    button, input, select {
+      font: inherit;
+    }
+
+    /* HEADER */
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding: 9px 28px;
+      background: var(--white);
+      border-bottom: 3px solid var(--orange);
+      box-shadow: 0 2px 8px rgba(43, 34, 32, .08);
+    }
+
+    .brand h1 {
+      margin: 0;
+      font: 700 27px 'Playfair Display', serif;
+      background: linear-gradient(90deg, var(--red), var(--orange));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .tagline {
+      margin: 2px 0 0;
+      font-size: 10px;
+      letter-spacing: 2px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .site-nav a {
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      transition: color .2s ease;
+    }
+
+    .site-nav a:hover,
+    .site-nav a.active {
+      color: var(--red);
+    }
+
+    .crm-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      color: var(--red);
+      white-space: nowrap;
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* BUTTONS */
+
+    .btn {
+      background: var(--red);
+      color: var(--white);
+      border: 1px solid var(--red);
+      border-radius: 25px;
+      padding: 8px 15px;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 600;
+      transition: .2s ease;
+    }
+
+    .btn:hover {
+      background: var(--orange);
+      border-color: var(--orange);
+    }
+
+    .btn:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    a:focus-visible {
+      outline: 2px solid var(--orange);
+      outline-offset: 3px;
+    }
+
+    /* MAIN */
+
+    main {
+      max-width: 1300px;
+      margin: auto;
+      padding: 22px 24px;
+    }
+
+    .page-heading {
+      margin: 0 0 16px;
+      font: 700 23px 'Playfair Display', serif;
+      color: var(--red);
+    }
+
+    /* STATISTICS */
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(130px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .stat {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .stat b {
+      display: block;
+      font-size: 25px;
+      color: var(--red);
+    }
+
+    .stat span {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* SEARCH AND FILTER */
+
+    .bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 13px;
+    }
+
+    .bar input,
+    .bar select {
+      min-height: 40px;
+      padding: 8px 12px;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      background: var(--white);
+      color: var(--ink);
+    }
+
+    .bar input {
+      flex: 1;
+      min-width: 220px;
+    }
+
+    /* TABLE */
+
+    .wrap {
+      overflow-x: auto;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      min-width: 900px;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    th, td {
+      padding: 11px 12px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+    }
+
+    th {
+      background: #fbf3ea;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    td a {
+      display: inline-block;
+      color: var(--red);
+      text-decoration: none;
+      margin-right: 7px;
+    }
+
+    td a:hover {
+      text-decoration: underline;
+    }
+
+    td input {
+      width: 100%;
+      min-width: 110px;
+      padding: 7px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+    }
+
+    /* LEAD STATUS */
+
+    .st {
+      padding: 6px 8px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: white;
+      font-size: 12px;
+    }
+
+    .st.New {
+      background: #fff0d9;
+    }
+
+    .st.Contacted {
+      background: #e3f0ff;
+    }
+
+    .st.Quoted {
+      background: #f1e6ff;
+    }
+
+    .st.Confirmed {
+      background: #dcf5e3;
+    }
+
+    .st.Lost {
+      background: #eee;
+    }
+
+    .delete-btn {
+      border: 0;
+      background: none;
+      color: #b00020;
+      cursor: pointer;
+      font-size: 17px;
+    }
+
+    .empty {
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .small {
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .storage-note {
+      margin-top: 13px;
+      line-height: 1.6;
+    }
+
+    /* LOGIN GATE */
+
+    #gate {
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: var(--bg);
+    }
+
+    #gate form {
+      width: min(360px, 100%);
+      padding: 28px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(43, 34, 32, .08);
+    }
+
+    #gate h2 {
+      margin: 0 0 8px;
+      font: 700 25px 'Playfair Display', serif;
+      color: var(--red);
+    }
+
+    #gate input {
+      width: 100%;
+      margin: 10px 0 14px;
+      padding: 11px;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+    }
+
+    #gateErr {
+      min-height: 18px;
+      color: #b00020;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 900px) {
+      .stats {
+        grid-template-columns: repeat(3, minmax(120px, 1fr));
+      }
+
+      header {
+        padding: 10px 18px;
+      }
+
+      .header-right {
+        gap: 12px;
+      }
+    }
+
+    @media (max-width: 650px) {
+      header {
+        padding: 10px 14px;
+        gap: 10px;
+      }
+
+      .brand h1 {
+        font-size: 23px;
+      }
+
+      .tagline {
+        font-size: 9px;
+        letter-spacing: 1.5px;
+      }
+
+      .header-right {
+        width: 100%;
+        justify-content: space-between;
+        gap: 9px;
+      }
+
+      .site-nav {
+        gap: 12px;
+      }
+
+      .site-nav a {
+        font-size: 11px;
+      }
+
+      .crm-label {
+        display: none;
+      }
+
+      .actions {
+        gap: 6px;
+      }
+
+      .actions .btn {
+        padding: 8px 10px;
+        font-size: 11px;
+      }
+
+      main {
+        padding: 17px 14px;
+      }
+
+      .stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .bar input {
+        min-width: 100%;
+      }
+
+      .bar select {
+        flex: 1;
+        min-width: 0;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .brand h1 {
+        font-size: 21px;
+      }
+
+      .header-right {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .actions {
+        width: 100%;
+      }
+
+      .actions .btn {
+        flex: 1;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- LOGIN -->
+
+  <div id="gate">
+    <form id="gateForm">
+      <h2>Golden Takin CRM</h2>
+      <p class="small">Staff dashboard access</p>
+
+      <label for="pin" class="small">Enter staff PIN</label>
+
+      <input
+        id="pin"
+        type="password"
+        autocomplete="current-password"
+        placeholder="Enter PIN"
+        required
+      >
+
+      <button class="btn" type="submit" style="width:100%">
+        Open dashboard
+      </button>
+
+      <p id="gateErr" class="small" aria-live="polite"></p>
+    </form>
+  </div>
+
+  <!-- HEADER -->
+
+  <header>
+    <div class="brand">
+      <h1>Golden Takin Holidays</h1>
+      <p class="tagline">BHUTAN TO INDIA • SINCE THIMPHU</p>
+    </div>
+
+    <div class="header-right">
+
+      <nav class="site-nav" aria-label="Website navigation">
+        <a href="index.html">Website</a>
+        <a href="crm.html" class="active" aria-current="page">CRM</a>
+      </nav>
+
+      <span class="crm-label">CRM DASHBOARD</span>
+
+      <div class="actions">
+        <button class="btn" type="button" id="addBtn">Add Lead</button>
+        <button class="btn" type="button" id="csvBtn">Export CSV</button>
+        <button class="btn" type="button" id="lockBtn">Lock</button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- MAIN DASHBOARD -->
+
+  <main>
+    <h2 class="page-heading">Dashboard Overview</h2>
+
+    <div class="stats" id="stats"></div>
+
+    <div class="bar">
+      <input
+        id="search"
+        type="search"
+        placeholder="Search name, phone, package, notes..."
+        aria-label="Search leads"
+      >
+
+      <select id="fStatus" aria-label="Filter by status">
+        <option value="">All statuses</option>
+      </select>
+
+      <select id="fSource" aria-label="Filter by source">
+        <option value="">All sources</option>
+      </select>
+    </div>
+
+    <div class="wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Customer</th>
+            <th>Enquiry</th>
+            <th>Source</th>
+            <th>Status</th>
+            <th>Notes</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+
+        <tbody id="rows"></tbody>
+      </table>
+
+      <div class="empty" id="empty" hidden>
+        No leads found. Add a new lead or change your search filters.
+      </div>
+    </div>
+
+    <p class="small storage-note">
+      Note: Leads are currently stored in this browser only. They are not
+      automatically shared with other staff members or devices.
+    </p>
+  </main>
+
+  <script>
+    /* CONFIGURATION */
+
+    const PIN = 'golden2026'; // Change this PIN
+    const KEY = 'gt_leads';
+
+    const STATUSES = [
+      'New',
+      'Contacted',
+      'Quoted',
+      'Confirmed',
+      'Lost'
+    ];
+
+    const $ = selector => document.querySelector(selector);
+
+    function createElement(tag, className, text) {
+      const element = document.createElement(tag);
+
+      if (className) {
+        element.className = className;
+      }
+
+      if (text !== undefined && text !== null) {
+        element.textContent = text;
+      }
+
+      return element;
+    }
+
+    /* STORAGE */
+
+    function load() {
+      try {
+        const data = JSON.parse(localStorage.getItem(KEY));
+        return Array.isArray(data) ? data : [];
+      } catch (error) {
+        return [];
+      }
+    }
+
+    function save(leads) {
+      localStorage.setItem(KEY, JSON.stringify(leads));
+    }
+
+    /* LOGIN */
+
+    function unlock() {
+      $('#gate').style.display = 'none';
+      render();
+    }
+
+    function isUnlocked() {
+      return sessionStorage.getItem('gt_ok') === '1';
+    }
+
+    if (isUnlocked()) {
+      unlock();
+    }
+
+    $('#gateForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      if ($('#pin').value === PIN) {
+        sessionStorage.setItem('gt_ok', '1');
+        $('#gateErr').textContent = '';
+        unlock();
+      } else {
+        $('#gateErr').textContent = 'Incorrect PIN. Please try again.';
+        $('#pin').value = '';
+        $('#pin').focus();
+      }
+    });
+
+    $('#lockBtn').addEventListener('click', function() {
+      sessionStorage.removeItem('gt_ok');
+      location.reload();
+    });
+
+    /* STATUS FILTER OPTIONS */
+
+    STATUSES.forEach(status => {
+      $('#fStatus').appendChild(
+        new Option(status, status)
+      );
+    });
+
+    /* DASHBOARD */
+
+    function render() {
+      const all = load();
+
+      const query = $('#search').value.toLowerCase().trim();
+      const selectedStatus = $('#fStatus').value;
+      const selectedSource = $('#fSource').value;
+
+      // Populate source filter
+
+      const sources = [
+        ...new Set(
+          all.map(lead => lead.source).filter(Boolean)
+        )
+      ];
+
+      $('#fSource').textContent = '';
+      $('#fSource').appendChild(
+        new Option('All sources', '')
+      );
+
+      sources.forEach(source => {
+        $('#fSource').appendChild(
+          new Option(source, source)
+        );
+      });
+
+      $('#fSource').value = sources.includes(selectedSource)
+        ? selectedSource
+        : '';
+
+      // Statistics
+
+      const confirmed = all.filter(
+        lead => lead.status === 'Confirmed'
+      ).length;
+
+      const statistics = [
+        ['Total leads', all.length],
+        [
+          'New',
+          all.filter(lead => lead.status === 'New').length
+        ],
+        [
+          'In progress',
+          all.filter(
+            lead => ['Contacted', 'Quoted'].includes(lead.status)
+          ).length
+        ],
+        ['Confirmed', confirmed],
+        [
+          'Conversion',
+          all.length
+            ? Math.round((confirmed / all.length) * 100) + '%'
+            : '0%'
+        ]
+      ];
+
+      $('#stats').textContent = '';
+
+      statistics.forEach(([label, value]) => {
+        const card = createElement('div', 'stat');
+
+        card.append(
+          createElement('b', '', value),
+          createElement('span', '', label)
+        );
+
+        $('#stats').appendChild(card);
+      });
+
+      // Search and filters
+
+      const filteredLeads = all.filter(lead => {
+        const matchesStatus =
+          !selectedStatus || lead.status === selectedStatus;
+
+        const matchesSource =
+          !selectedSource || lead.source === selectedSource;
+
+        const searchableText = [
+          lead.name,
+          lead.phone,
+          lead.package,
+          lead.request,
+          lead.notes,
+          lead.source
+        ].join(' ').toLowerCase();
+
+        const matchesSearch =
+          !query || searchableText.includes(query);
+
+        return matchesStatus && matchesSource && matchesSearch;
+      });
+
+      // Render table
+
+      const tableBody = $('#rows');
+      tableBody.textContent = '';
+
+      $('#empty').hidden = filteredLeads.length > 0;
+
+      filteredLeads.forEach(lead => {
+        const row = createElement('tr');
+
+        // Date
+
+        const dateCell = createElement('td');
+
+        const createdDate = new Date(lead.created);
+
+        const dateText = Number.isNaN(createdDate.getTime())
+          ? '-'
+          : createdDate.toLocaleDateString('en-GB') + ' ' +
+            createdDate.toLocaleTimeString([], {
+              hour: '2-digit',
+              minute: '2-digit'
+            });
+
+        dateCell.textContent = dateText;
+        row.appendChild(dateCell);
+
+        // Customer
+
+        const customerCell = createElement('td');
+
+        customerCell.append(
+          createElement('b', '', lead.name || '-'),
+          createElement('br')
+        );
+
+        if (lead.phone) {
+          const phoneLink = createElement('a', '', lead.phone);
+          phoneLink.href = 'tel:' + lead.phone;
+
+          const digits = String(lead.phone).replace(/\D/g, '');
+
+          const whatsappLink = createElement('a', '', 'WhatsApp');
+          whatsappLink.href = 'https://wa.me/' + digits;
+          whatsappLink.target = '_blank';
+          whatsappLink.rel = 'noopener noreferrer';
+
+          customerCell.append(phoneLink, whatsappLink);
+        }
+
+        row.appendChild(customerCell);
+
+        // Enquiry
+
+        const enquiryCell = createElement('td');
+
+        enquiryCell.append(
+          createElement('b', '', lead.package || '-'),
+          createElement('br')
+        );
+
+        const enquiryDetails = [
+          lead.date && 'Date: ' + lead.date,
+          lead.travellers,
+          lead.request
+        ].filter(Boolean).join(' • ');
+
+        enquiryCell.appendChild(
+          createElement('span', 'small', enquiryDetails)
+        );
+
+        row.appendChild(enquiryCell);
+
+        // Source
+
+        row.appendChild(
+          createElement('td', '', lead.source || '-')
+        );
+
+        // Status
+
+        const statusCell = createElement('td');
+        const statusSelect = createElement(
+          'select',
+          'st ' + (lead.status || 'New')
+        );
+
+        statusSelect.setAttribute(
+          'aria-label',
+          'Status for ' + (lead.name || 'lead')
+        );
+
+        STATUSES.forEach(status => {
+          statusSelect.appendChild(
+            new Option(status, status)
+          );
+        });
+
+        statusSelect.value = STATUSES.includes(lead.status)
+          ? lead.status
+          : 'New';
+
+        statusSelect.addEventListener('change', function() {
+          updateLead(lead.id, { status: statusSelect.value });
+        });
+
+        statusCell.appendChild(statusSelect);
+        row.appendChild(statusCell);
+
+        // Notes
+
+        const notesCell = createElement('td');
+        const notesInput = createElement('input');
+
+        notesInput.type = 'text';
+        notesInput.value = lead.notes || '';
+        notesInput.placeholder = 'Add note...';
+        notesInput.setAttribute(
+          'aria-label',
+          'Notes for ' + (lead.name || 'lead')
+        );
+
+        notesInput.addEventListener('change', function() {
+          updateLead(
+            lead.id,
+            { notes: notesInput.value },
+            true
+          );
+        });
+
+        notesCell.appendChild(notesInput);
+        row.appendChild(notesCell);
+
+        // Delete
+
+        const actionCell = createElement('td');
+        const deleteButton = createElement(
+          'button',
+          'delete-btn',
+          '🗑'
+        );
+
+        deleteButton.type = 'button';
+        deleteButton.title = 'Delete lead';
+        deleteButton.setAttribute('aria-label', 'Delete lead');
+
+        deleteButton.addEventListener('click', function() {
+          if (confirm('Are you sure you want to delete this lead?')) {
+            const remainingLeads = load().filter(
+              item => item.id !== lead.id
+            );
+
+            save(remainingLeads);
+            render();
+          }
+        });
+
+        actionCell.appendChild(deleteButton);
+        row.appendChild(actionCell);
+
+        tableBody.appendChild(row);
+      });
+    }
+
+    /* UPDATE LEAD */
+
+    function updateLead(id, changes, quiet = false) {
+      const leads = load();
+
+      const index = leads.findIndex(
+        lead => lead.id === id
+      );
+
+      if (index === -1) {
+        return;
+      }
+
+      Object.assign(leads[index], changes);
+      save(leads);
+
+      if (!quiet) {
+        render();
+      }
+    }
+
+    /* SEARCH AND FILTER EVENTS */
+
+    $('#search').addEventListener('input', render);
+    $('#fStatus').addEventListener('change', render);
+    $('#fSource').addEventListener('change', render);
+
+    window.addEventListener('storage', function() {
+      if (isUnlocked()) {
+        render();
+      }
+    });
+
+    /* BHUTANESE PHONE VALIDATION */
+
+    function validateBhutanPhone(value) {
+      const phone = value.replace(/[\s-]/g, '');
+
+      // Local Bhutanese mobile number
+
+      if (/^(17|77)\d{6}$/.test(phone)) {
+        return '+975' + phone;
+      }
+
+      // International Bhutanese mobile number
+
+      if (/^\+975(17|77)\d{6}$/.test(phone)) {
+        return phone;
+      }
+
+      return null;
+    }
+
+    /* ADD LEAD */
+
+    $('#addBtn').addEventListener('click', function() {
+      const nameInput = prompt('Customer name:');
+
+      if (nameInput === null || !nameInput.trim()) {
+        return;
+      }
+
+      const name = nameInput.trim();
+
+      let phone = null;
+
+      while (!phone) {
+        const phoneInput = prompt(
+          'Enter a valid Bhutanese mobile number:\n\n' +
+          'Example: +97517123456\n' +
+          'Or: 17123456'
+        );
+
+        if (phoneInput === null) {
+          return;
+        }
+
+        phone = validateBhutanPhone(phoneInput.trim());
+
+        if (!phone) {
+          alert(
+            'Invalid Bhutanese phone number.\n\n' +
+            'Enter a number starting with 17 or 77.\n' +
+            'Example: +97517123456'
+          );
+        }
+      }
+
+      const packageName = prompt('Package or service:');
+
+      if (packageName === null) {
+        return;
+      }
+
+      const leads = load();
+
+      leads.unshift({
+        id: 'L' + Date.now(),
+        created: new Date().toISOString(),
+        status: 'New',
+        notes: '',
+        name: name,
+        phone: phone,
+        package: packageName.trim(),
+        source: 'Manual',
+        date: '',
+        travellers: '',
+        request: ''
+      });
+
+      save(leads);
+      render();
+
+      alert('Lead added successfully!');
+    });
+
+    /* EXPORT CSV */
+
+    $('#csvBtn').addEventListener('click', function() {
+      const columns = [
+        'created',
+        'name',
+        'phone',
+        'package',
+        'date',
+        'travellers',
+        'request',
+        'source',
+        'status',
+        'notes'
+      ];
+
+      const quoteCSV = value => {
+        return '"' +
+          String(value == null ? '' : value).replace(/"/g, '""') +
+          '"';
+      };
+
+      const csvContent = [
+        columns.join(','),
+
+        ...load().map(lead =>
+          columns.map(column => quoteCSV(lead[column])).join(',')
+        )
+      ].join('\n');
+
+      const blob = new Blob(
+        ['\uFEFF' + csvContent],
+        { type: 'text/csv;charset=utf-8;' }
+      );
+
+      const url = URL.createObjectURL(blob);
+      const downloadLink = createElement('a');
+
+      downloadLink.href = url;
+      downloadLink.download =
+        'golden-takin-leads-' +
+        new Date().toISOString().slice(0, 10) +
+        '.csv';
+
+      document.body.appendChild(downloadLink);
+      downloadLink.click();
+      downloadLink.remove();
+
+      setTimeout(() => {
+        URL.revokeObjectURL(url);
+      }, 1000);
+    });
+  </script>
+
+</body>
+</html>
