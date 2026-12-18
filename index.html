@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width,initial-scale=1" name="viewport" />
+  <title>Golden Takin Holidays — Bhutan to India</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="css/styles.css" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="top">
+    <span>📍 Thimphu, Bhutan • Golden Takin Holidays</span>
+    <span>WhatsApp Query • EN / Dzongkha • Nu. / INR</span>
+  </div>
+
+  <header>
+    <div class="logo">
+      <b>Golden <span>Takin</span> Holidays</b>
+      <div style="font-size:12px;letter-spacing:2px">BHUTAN TO INDIA • SINCE THIMPHU</div>
+    </div>
+    <nav>
+      <a href="#home">Home</a>
+      <div class="mega">
+        <a href="#packages">Destinations ▾</a>
+        <div class="drop">
+          <div>
+            <b>East &amp; Jungle</b>
+            <a href="#packages">Sundarban</a>
+            <a href="#packages">Bhitarkanika – Indian Amazon</a>
+          </div>
+          <div>
+            <b>West &amp; Desert</b>
+            <a href="#packages">Thar Desert</a>
+            <a href="#packages">Jodhpur • Jaisalmer</a>
+          </div>
+          <div>
+            <b>Golden Triangle</b>
+            <a href="#packages">Delhi – Red Fort, Jama Masjid</a>
+            <a href="#packages">Agra – Taj Mahal, Agra Fort</a>
+            <a href="#packages">Jaipur</a>
+          </div>
+          <div>
+            <b>Deccan &amp; South</b>
+            <a href="#packages">Bibi Ka Maqbara</a>
+            <a href="#packages">Ajanta &amp; Ellora</a>
+            <a href="#packages">Goa • Pondicherry</a>
+            <a href="#packages">Amritsar</a>
+          </div>
+        </div>
+      </div>
+      <a href="#packages">Packages</a>
+      <a href="#services">Ticketing &amp; Cab</a>
+      <a href="#faq">FAQ</a>
+      <a href="#booking">Book Now</a>
+    </nav>
+    <button class="btn" onclick="document.getElementById('booking').scrollIntoView()">Book Now</button>
+  </header>
+
+  <section class="hero" id="home">
+    <img class="on" src="assets/images/image_1_a7f5baa4a4a8.webp" />
+    <img src="assets/images/image_2_1b373de5669b.webp" />
+    <img src="assets/images/image_3_c95b741cd41c.webp" />
+    <img src="assets/images/image_4_c03c20373b06.webp" />
+    <img src="assets/images/image_5_b640a0833004.webp" />
+    <div class="ov">
+      <div>
+        <span style="background:#F58220;padding:6px 12px;border-radius:20px;font-weight:700">★ BHUTAN TO INDIA SPECIALIST</span>
+        <h1>From the Himalayas<br />to the Heart of India</h1>
+        <p>Sundarban • Bhitarkanika • Thar Desert • Golden Triangle • Amritsar • Deccan • Goa • Pondicherry — made for Bhutanese travellers, with Bhutanese food care, Dzongkha / English support &amp; Tour Manager.</p>
+        <br />
+        <button class="btn btn2" onclick="document.getElementById('packages').scrollIntoView()">Explore Packages →</button>
+        <button class="btn" onclick="document.getElementById('booking').scrollIntoView()">Check Availability</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+
+    <div class="strip">
+      <div><b>✔ All-Inclusive</b><br />Flights • Hotels • Meals • Sightseeing</div>
+      <div><b>✔ Tour Manager</b><br />Experienced &amp; caring throughout</div>
+      <div><b>✔ No Hidden Costs</b><br />Transparent pricing in Nu.</div>
+      <div><b>✔ Bhutan Friendly</b><br />No visa for Bhutanese • ID only</div>
+    </div>
+
+    <h2 id="packages" style="font-size:34px">All Tour Packages — Online Booking</h2>
+    <p>
+      <b>Tour Colour Legend:</b>
+      <span style="color:#1B6B3A">● Jungle</span> •
+      <span style="color:#D98E00">● Desert</span> •
+      <span style="color:#9E1B32">● Heritage</span> •
+      <span style="color:#C89A00">● Spiritual</span> •
+      <span style="color:#0E7C7B">● Beach</span> •
+      <span style="color:#F58220">● Family</span>
+    </p>
+
+    <div class="filters">
+      <button class="on" onclick="filt('All',this)">All</button>
+      <button onclick="filt('Jungle',this)">Jungle</button>
+      <button onclick="filt('Desert',this)">Desert</button>
+      <button onclick="filt('Heritage',this)">Heritage</button>
+      <button onclick="filt('Beach',this)">Beach</button>
+      <button onclick="filt('Family',this)">Family</button>
+    </div>
+    <br />
+
+    <div class="grid" id="grid">
+
+      <article class="card" data-cat="Jungle">
+        <div class="imgwrap">
+          <img alt="Sundarban Mangrove Safari" src="assets/images/image_3_c95b741cd41c.webp" />
+          <span class="tag">8 seats left</span>
+          <span class="cat" style="background:#1B6B3A">Jungle</span>
+        </div>
+        <div class="p">
+          <h3>Sundarban Mangrove Safari</h3>
+          <p class="meta">5N / 6D • From Thimphu / Paro</p>
+          <p>Kolkata • Boat Safari • Watchtowers • Village Walk</p>
+          <div class="row">
+            <div>
+              <span class="from">From</span>
+              <b class="price">Nu. 68,500</b>
+              <small>per person • twin sharing</small>
+            </div>
+            <button onclick="book('Sundarban Mangrove Safari','68,500')">Book Now</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="Jungle">
+        <div class="imgwrap">
+          <img alt="Bhitarkanika – Indian Amazon" src="assets/images/image_6_4b248e738197.webp" />
+          <span class="tag">Filling Fast</span>
+          <span class="cat" style="background:#1B6B3A">Jungle</span>
+        </div>
+        <div class="p">
+          <h3>Bhitarkanika – Indian Amazon</h3>
+          <p class="meta">6N / 7D • From Thimphu / Paro</p>
+          <p>Odisha • Crocodile Creek • Birding • Mangrove Cruise</p>
+          <div class="row">
+            <div>
+              <span class="from">From</span>
+              <b class="price">Nu. 78,000</b>
+              <small>per person • twin sharing</small>
+            </div>
+            <button onclick="book('Bhitarkanika – Indian Amazon','78,000')">Book Now</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="Jungle">
+        <div class="imgwrap">
+          <img alt="Jungle Twin: Sundarban + Bhitarkanika" src="assets/images/image_6_4b248e738197.webp" />
+          <span class="tag">Best Seller</span>
+          <span class="cat" style="background:#1B6B3A">Jungle</span>
+        </div>
+        <div class="p">
+          <h3>Jungle Twin: Sundarban + Bhitarkanika</h3>
+          <p class="meta">9N / 10D • From Thimphu / Paro</p>
+          <p>Two jungles • Two states • Full safari</p>
+          <div class="row">
+            <div>
+              <span class="from">From</span>
+              <b class="price">Nu. 118,000</b>
+              <small>per person • twin sharing</small>
+            </div>
+            <button onclick="book('Jungle Twin: Sundarban + Bhitarkanika','118,000')">Book Now</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="Desert">
+        <div class="imgwrap">
+          <img alt="Thar Desert Royal" src="assets/images/image_2_1b373de5669b.webp" />
+          <span class="tag">8 seats left</span>
+          <span class="cat" style="background:#D98E00">Desert</span>
+        </div>
+        <div class="p">
+          <h3>Thar Desert Royal</h3>
+          <p class="meta">6N / 7D • From Thimphu / Paro</p>
+          <p>Jodhpur Mehrangarh • Jaisalmer • Sam Dunes Camel • Desert Camp Night</p>
+          <div class="row">
+            <div>
+              <span class="from">From</span>
+              <b class="price">Nu. 85,000</b>
+              <small>per person • twin sharing</small>
+            </div>
+            <button onclick="book('Thar Desert Royal','85,000')">Book Now</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="Desert">
+        <div class="imgwrap">
+          <img alt="Thar + Golden Triangle" src="assets/images/image_2_1b373de5669b.webp" />
+          <span class="tag">New</span>
+          <span class="cat" style="background:#D98E00">Desert</span>
+        </div>
+        <div class="p">
+          <h3>Thar + Golden Triangle</h3>
+          <p class="meta">10N / 11D • From Thimphu / Paro</p>
+          <p>Desert + Delhi + Agra + Jaipur</p>
+          <div class="row">
+            <div>
+              <span class="from">From</span>
+              <b class="price">Nu. 145,000</b>
+              <small>per person • twin sharing</small>
+            </div>
+            <button onclick="book('Thar + Golden Triangle','145,000')">Book Now</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="Heritage">
+        <div class="imgwrap">
+          <img alt="Golden Triangle Classic" src="assets/images/image_1_a7f5baa4a4a8.webp" />
+          <span class="tag">Best Seller</span>
+          <span class="cat" style="background:#9E1B32">Heritage</span>
+        </div>
+        <div class="p">
+          <h3>Golden Triangle Classic</h3>
+          <p class="meta">6N / 7D • From Thimphu / Paro</p>
+          <p>Delhi Red Fort &amp; Jama Masjid • Agra Taj Mahal &amp; Agra Fort • Jaipur</p>
+          <div class="row">
+            <div>
+              <span class="from">From</span>
+              <b class="price">Nu. 92,000</b>
+              <small>per person • twin sharing</small>
+            </div>
+            <button onclick="book('Golden Triangle Classic','92,000')">Book Now</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="Heritage">
+        <div class="imgwrap">
+          <img alt="Golden Triangle + Amritsar" src="assets/images/image_1_a7f5baa4a4a8.webp" />
+          <span class="tag">Filling Fast</span>
+          <span class="cat" style="background:#9E1B32">Heritage</span>
+        </div>
+        <div class="p">
+          <h3>Golden Triangle + Amritsar</h3>
+          <p class="meta">9N / 10D • From Thimphu / Paro</p>
+          <p>Golden Triangle + Golden Temple • Wagah Border</p>
+          <div class="row">
+            <div>
+              <span class="from">From</span>
+              <b class="price">Nu. 135,000</b>
+              <small>per person • twin sharing</small>
+            </div>
+            <button onclick="book('Golden Triangle + Amritsar','135,000')">Book Now</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="Heritage">
+        <div class="imgwrap">
+          <img alt="Deccan Heritage" src="assets/images/image_7_acb11c6d93dd.webp" />
+          <span class="tag">New</span>
+          <span class="cat" style="background:#9E1B32">Heritage</span>
+        </div>
+        <div class="p">
+          <h3>Deccan Heritage</h3>
+          <p class="meta">7N / 8D • From Thimphu / Paro</p>
+          <p>Bibi Ka Maqbara • Ajanta &amp; Ellora • Deccan Plateau</p>
+          <div class="row">
+            <div>
+              <span class="from">From</span>
+              <b class="price">Nu. 98,000</b>
+              <small>per person • twin sharing</small>
+            </div>
+            <button onclick="book('Deccan Heritage','98,000')">Book Now</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="Beach">
+        <div class="imgwrap">
+          <img alt="South Heritage + Beach" src="assets/images/image_8_a1c65f1be4e3.webp" />
+          <span class="tag">Best Seller</span>
+          <span class="cat" style="background:#0E7C7B">Beach</span>
+        </div>
+        <div class="p">
+          <h3>South Heritage + Beach</h3>
+          <p class="meta">8N / 9D • From Thimphu / Paro</p>
+          <p>Pondicherry French Quarter + Goa Beach</p>
+          <div class="row">
+            <div>
+              <span class="from">From</span>
+              <b class="price">Nu. 112,000</b>
+              <small>per person • twin sharing</small>
+            </div>
+            <button onclick="book('South Heritage + Beach','112,000')">Book Now</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="Beach">
+        <div class="imgwrap">
+          <img alt="Goa Beach Escape" src="assets/images/image_5_b640a0833004.webp" />
+          <span class="tag">8 seats left</span>
+          <span class="cat" style="background:#0E7C7B">Beach</span>
+        </div>
+        <div class="p">
+          <h3>Goa Beach Escape</h3>
+          <p class="meta">5N / 6D • From Thimphu / Paro</p>
+          <p>North &amp; South Goa • Cruise • Beach Shack</p>
+          <div class="row">
+            <div>
+              <span class="from">From</span>
+              <b class="price">Nu. 82,000</b>
+              <small>per person • twin sharing</small>
+            </div>
+            <button onclick="book('Goa Beach Escape','82,000')">Book Now</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="Beach">
+        <div class="imgwrap">
+          <img alt="Pondicherry French Soul" src="assets/images/image_8_a1c65f1be4e3.webp" />
+          <span class="tag">New</span>
+          <span class="cat" style="background:#0E7C7B">Beach</span>
+        </div>
+        <div class="p">
+          <h3>Pondicherry French Soul</h3>
+          <p class="meta">4N / 5D • From Thimphu / Paro</p>
+          <p>White Town • Promenade • Auroville • Cafes</p>
+          <div class="row">
+            <div>
+              <span class="from">From</span>
+              <b class="price">Nu. 68,000</b>
+              <small>per person • twin sharing</small>
+            </div>
+            <button onclick="book('Pondicherry French Soul','68,000')">Book Now</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="Family">
+        <div class="imgwrap">
+          <img alt="Grand India for Bhutanese" src="assets/images/image_4_c03c20373b06.webp" />
+          <span class="tag">Limited</span>
+          <span class="cat" style="background:#F58220">Family</span>
+        </div>
+        <div class="p">
+          <h3>Grand India for Bhutanese</h3>
+          <p class="meta">14N / 15D • From Thimphu / Paro</p>
+          <p>All Highlights • One Grand Journey • Tour Manager</p>
+          <div class="row">
+            <div>
+              <span class="from">From</span>
+              <b class="price">Nu. 198,000</b>
+              <small>per person • twin sharing</small>
+            </div>
+            <button onclick="book('Grand India for Bhutanese','198,000')">Book Now</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <h2 id="services" style="font-size:34px;margin-top:40px">Ticketing, Cab &amp; Other Services</h2>
+    <div class="services">
+      <div class="svc">
+        <h3>✈️ Flight Ticketing</h3>
+        <p>Paro / Bagdogra / Kolkata / Delhi — best fares, baggage help.</p>
+        <button class="btn" onclick="svc('Flight Ticketing')">Enquire</button>
+      </div>
+      <div class="svc">
+        <h3>🚆 Train Ticketing</h3>
+        <p>Sleeper / AC • Tatkal help • Station transfers.</p>
+        <button class="btn" onclick="svc('Train Ticketing')">Enquire</button>
+      </div>
+      <div class="svc">
+        <h3>🚌 Bus Ticketing</h3>
+        <p>AC / Non-AC • Group coach • 60-seater available.</p>
+        <button class="btn" onclick="svc('Bus Ticketing')">Enquire</button>
+      </div>
+      <div class="svc">
+        <h3>🚕 Cab Booking</h3>
+        <p>Sedan • Innova • Tempo Traveller • Coach. Fare estimate on booking.</p>
+        <button class="btn" onclick="svc('Cab Booking')">Book Cab</button>
+      </div>
+      <div class="svc">
+        <h3>🏨 Hotel Booking</h3>
+        <p>3★–5★ • Family rooms • Vegetarian / Bhutanese food care.</p>
+        <button class="btn" onclick="svc('Hotel Booking')">Enquire</button>
+      </div>
+      <div class="svc">
+        <h3>🛂 Visa • Insurance • Forex</h3>
+        <p>Permit assistance • Travel insurance up to 70 yrs • Currency help.</p>
+        <button class="btn" onclick="svc('Visa / Insurance / Forex')">Enquire</button>
+      </div>
+    </div>
+
+    <h2 id="booking" style="font-size:34px;margin-top:40px">Online Booking / Enquiry</h2>
+    <form id="bookingForm" onsubmit="handleBooking(event)">
+      <div class="two">
+        <div>
+          <label for="fullname">Full Name</label>
+          <input id="fullname" placeholder="Your name" required />
+
+          <label for="phone">Phone / WhatsApp</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            required
+            inputmode="tel"
+            autocomplete="tel"
+            placeholder="+97517123456 or +97577123456"
+            pattern="^\+975(17|77)[0-9]{6}$"
+            title="Enter a valid Bhutanese mobile number with country code, e.g. +97517123456 or +97577123456"
+            minlength="12"
+            maxlength="12"
+          />
+
+          <label for="pkg">Package / Service</label>
+          <input id="pkg" value="Golden Triangle Classic" />
+        </div>
+        <div>
+          <label for="traveldate">Travel Date</label>
+          <input id="traveldate" type="date" />
+
+          <label for="travellers">Travellers</label>
+          <select id="travellers">
+            <option>2 Travellers</option>
+            <option>4 Travellers</option>
+            <option>Group 10+</option>
+            <option>Group 20+</option>
+          </select>
+
+          <label for="request">Special Request</label>
+          <textarea id="request" placeholder="Vegetarian, pickup from Thimphu, cab needed..."></textarea>
+        </div>
+      </div>
+      <p>
+        <b>Price estimate:</b>
+        <span id="est">Nu. 92,000 per person</span>
+        • Pay Nu. 5,000 to confirm seat • EMI available
+      </p>
+      <button class="btn btn2" type="submit">Confirm Booking Request →</button>
+    </form>
+
+    <h2 id="faq" style="font-size:34px;margin-top:40px">FAQ • AI Support</h2>
+    <details open>
+      <summary><b>Do Bhutanese need a visa for India?</b></summary>
+      <p>No. Bhutanese citizens can travel to India with a valid Citizenship ID / Passport. No visa required.</p>
+    </details>
+    <details>
+      <summary><b>What is included?</b></summary>
+      <p>Hotels, meals as per itinerary, transfers, sightseeing, entrance fees, Tour Manager, insurance up to 70 years.</p>
+    </details>
+    <details>
+      <summary><b>Best time for Sundarban / Thar?</b></summary>
+      <p>Sundarban &amp; Bhitarkanika: Nov–Feb. Thar Desert: Nov–Feb. Golden Triangle: Oct–Mar. Goa: Nov–Feb.</p>
+    </details>
+    <details>
+      <summary><b>Food for Bhutanese travellers?</b></summary>
+      <p>Vegetarian, Bhutanese-friendly menus, chilli on request, and familiar meal timings on group tours.</p>
+    </details>
+
+  </div>
+
+  <a class="wa" href="https://wa.me/975000000000" target="_blank">💬 WhatsApp Query</a>
+
+  <div class="ai" onclick="document.getElementById('aibox').style.display=document.getElementById('aibox').style.display=='block'?'none':'block'">🤖 AI Support</div>
+  <div id="aibox">
+    <b>Golden Takin AI</b>
+    <p>Hello! Ask me about Sundarban, Thar Desert, Golden Triangle, cab booking or ticketing.</p>
+    <input id="q" placeholder="Type your question..." />
+    <button class="btn" onclick="document.getElementById('ans').innerText='For Bhutanese travellers: No visa needed, ID is enough. Best departures Nov–Feb. Share your dates on WhatsApp and we will send full itinerary + fare.'">Ask</button>
+    <p id="ans"></p>
+  </div>
+
+  <footer>
+    <h2>Golden Takin Holidays</h2>
+    <p>Thimphu, Bhutan • Bhutan to India Specialist • Sundarban • Bhitarkanika • Thar • Golden Triangle • Amritsar • Deccan • Goa • Pondicherry</p>
+    <p>© 2026 Golden Takin Holidays. All packages in Nu. • Prices per person twin sharing.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
